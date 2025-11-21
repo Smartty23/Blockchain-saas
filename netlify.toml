@@ -1,0 +1,8 @@
+[build]
+  command = "cd Blockchain-SaaS-main && npm install && npm run build"
+  publish = "Blockchain-SaaS-main/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
